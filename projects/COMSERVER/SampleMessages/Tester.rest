@@ -1,0 +1,4 @@
+### Find Sören Krämer by his MRN after sending HL7
+GET http://localhost:8080/fhir/r4/Patient?identifier=6621224 HTTP/1.1
+Authorization: Basic U3VwZXJVc2VyOlNZUzEyMw==
+Accept: application/json

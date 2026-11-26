@@ -92,7 +92,7 @@ XData BPL [ XMLNamespace = "http://www.intersystems.com/bpl" ]
 <assign property="response" value="callresponse" action="set" languageOverride="" />
 </response>
 </call>
-<if name='Is Update?' condition='response.Response.Status="200"' xpos='200' ypos='650' xend='200' yend='1600' >
+<if name='Is Update?' condition='+response.Response.Status=200' xpos='200' ypos='650' xend='200' yend='1600' >
 <true>
 <trace name='Trace' value='"App is an update"' xpos='335' ypos='800' />
 <if name='Mobile Phone?' condition='$LENGTH(context.PatientMobile) &gt; 2' xpos='335' ypos='900' xend='335' yend='1150' >
